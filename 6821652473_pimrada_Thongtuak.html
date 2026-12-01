@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ข้อมูลติดต่อ</title>
+</head>
+<body>
+    <h1>Ourgreenfish</h1>
+    <fieldset>
+            <legend>ข้อมูลส่วนตัว</legend>
+            <p>
+                <label for="username">ชื่อ *</label><br>
+                <input type="text" id="username" name="username"
+                    placeholder="เช่น somchai_ku"
+                    required minlength="4" maxlength="20"
+                    pattern="[a-zA-Z0-9_]+"
+                    title="ใช้ได้เฉพาะ a-z, 0-9 และ _ ความยาว 4-20 ตัว">
+            </p>
+             <p>
+                <label for="email">อีเมล *</label><br>
+                <input type="email" id="email" name="email"
+                    placeholder="name@ku.th" required autocomplete="email">
+            </p>
+
+            <p>
+                <label for="phone">หมายเลขโทรศัพท์</label><br>
+                <input type="tel" id="phone" name="phone"
+                    placeholder="0812345678" pattern="0[0-9]{9}"
+                    title="ตัวเลข 10 หลัก ขึ้นต้นด้วย 0">
+            </p>
+
+
+            </fieldset>
+             
+        <fieldset>
+             <p>
+                <label for="fullname">ชื่อบริษัท *</label><br>
+                <input type="text" id="fullname" name="fullname" required>
+            </p>
+            <label for="email">อีเมล *</label><br>
+                <input type="email" id="email" name="email"
+                    placeholder="name@ku.th" required autocomplete="email">
+                    <p>
+                <label for="fullname">ตำเเหน่งงาน *</label><br>
+                <input type="text" id="fullname" name="fullname" required>
+</head>
+<body>
